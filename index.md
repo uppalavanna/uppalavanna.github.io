@@ -2,14 +2,20 @@
 
 Uppalavannarama Bhikkhunupassaya Kappiya Association was founded in 2023 out of the intention of individuals in the Sydney Buddhist lay community to support an urban bhikkhuni residence for the practice and study of Buddhism. 
 
-The association assists bhikkhunis, sikkhamanas and samaneris by providing a rented residence in Harris Park (Uppalavannarama or UBU), and material support to invited monastics.
+The association assists bhikkhunis, sikkhamanas and samaneris by providing a rented residence in Western Sydney (Uppalavannarama or UBU), and material support to invited monastics.
 
 The association operates under the guidance of Ayya Suvira and within an orthodox Theravada practice tradition founded on the Pali Tipitaka and its commentaries.
 
+## Our Aspiration
+In 2025, the UBU committee committed to a long-term vision of purchasing property for the purpose of a bhikkhuni arama.
+
+Details will be updated as they become available.
 
 ## About Ayya Suvira
 
-Ayya Suvira received going forth as a novice in 2016. In early 2019 she completed a Buddhist pilgrimage to India and Nepal, having visited the four holy sites and the Buddha's bone relic in Delhi. In July 2019 she received ordination as a bhikkhuni, with Ayya Santini Mahatheri as preceptor. In 2021, she arrived in Sydney with next to nothing, but due to the loving support of the donors UBU was born and she was invited (offered pavarana) by the committee after incorporation in 2023. Her sincere aspiration is for the success of the UBU project.
+Ayya Suvira received going forth as a novice in 2016. In early 2019 she completed a Buddhist pilgrimage to India and Nepal, having visited the four holy sites and the Buddha's bone relic in Delhi. In July 2019 she received ordination as a bhikkhuni, with Ayya Santini Mahatheri as preceptor. In 2021, she arrived in Sydney with next to nothing, but due to the loving support of the donors UBU was born and she was invited (offered pavarana) by the committee after incorporation in 2023. Subsequently, she completed pilgrimage to holy sites in Sri Lanka in 2026.
+
+Her sincere aspiration is for the success of the UBU project.
 
 ## Practice
 
@@ -17,31 +23,15 @@ The primary source of teaching and practice at Uppalavannarama is the text of th
 
 Ayya Suvira encourages all people to sincerely practice meritorious deeds and the ten wholesome dhammas; and to learn, practice and transmit Buddhism widely for the purpose of liberation.
 
-## UBU Sangha at Harris Park
+## Information for Ordination Candidates and Stay
 
-* Monday between 7am-9am, weekly - full dana booking slot at Rosella Park, 43A Wigram St, Harris Park
-* Booking required - slot to offer full lunch dana at Harris Park.
-* Please bring own tongs/spoons to serve & cut all seeded fruits. No plastic takeaway containers or plastic water bottles please.
-* Sangha will cover bowl with hand when quantities are enough.
-* Please ensure that your dana group contains at least one female member to attend on the day.
-* Email [uppalavannarama.sangha@gmail.com](mailto:uppalavannarama.sangha@gmail.com) , ideally at least a week in advance to book.
-
-## UBU Sangha at Parramatta
-
-Location:
-```
-Foyer, Ground floor
-PHIVE building
-5, Parramatta Square
-```
-
-* Sundays 3.00pm-4.30pm weekly at PHIVE foyer. **Individual meditation and dhamma guidance** slot (women only) to meet with Ayya Suvira. Standard appointment time is 15 minutes, booking required. Email [uppalavannarama.sangha@gmail.com](mailto:uppalavannarama.sangha@gmail.com)
-
-Please note that all correspondence about Monday and Sunday must be strictly via email: as no phone contact will be provided, you must have a mobile device with web data to book.
+We currently do not have an ordination or stay pathway. 
 
 ## Visiting & House Dana Policy
 
-Please note that the sangha's ability to take bookings outside of the advertised public times is limited and at sangha discretion. The residence is closed to the general public.
+Please write to the sangha email for updated visiting information. Invitations to sangha for external events should include all transport costs and relevant meals. Please outline how you will cover this in your email.
+
+Please note that the sangha's ability to take bookings outside of the advertised public times is very limited and at sangha discretion. The residence is closed to the general public.
 
 ## Contact
 
